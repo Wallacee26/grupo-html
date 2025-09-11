@@ -6,7 +6,7 @@ header{
     font-size: 30px;
     box-shadow: inset 3px 3px 20px rgba(0, 0, 0, 1.4);
     border-radius: 10px;
-    height: 100px;
+    height: 50px;
     justify-content: center;
     display: flex;
     align-items: center;
@@ -61,7 +61,18 @@ button:active {
   box-shadow: 0 5px 0px rgba(0, 0, 0, 0.6);
 }
 
+.img1{
+    width: 100px;
+    height: auto;
+
+}
+
 
 body{
     background-color: bisque;
+    background-image: url("image/img1.jpg");
+    background-size:contain;
+    background-position: center;
+    background-size: 1100;
+
 }
